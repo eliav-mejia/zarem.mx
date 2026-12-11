@@ -323,6 +323,7 @@ const footerColumns = (b) => [
         { href: `${b}/contacto/`, label: 'Tienda y contacto' },
         { href: `${b}/terminos/`, label: 'Términos de venta' },
         { href: `${b}/privacidad/`, label: 'Aviso de privacidad' },
+        { href: '/politica-de-cookies.html', label: 'Política de cookies' },
     ] },
 ];
 const FOOTER_COLUMNS = CLIENT && !CLIENT.soon ? footerColumns(CLIENT.base) : [];
